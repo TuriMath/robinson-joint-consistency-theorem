@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9fcb5dc785c0b27f87c01954009a77e911fa9cc1863f2084e59f502609f722d3  Theorems/RobinsonJointConsistency/A.lean
+e9b04293fe3a95e5229f41390b7372a87436ccd706daf6c2f34a227d9c9e9f98  Theorems/RobinsonJointConsistency/B.lean
+bb9b7e7de71ea3acee4930e6c81d6768a70f3f08ed6058f3dcdb15612b7fe505  Theorems/RobinsonJointConsistency/Equiv.lean
