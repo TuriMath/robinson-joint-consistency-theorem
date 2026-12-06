@@ -1,0 +1,14 @@
+{
+  "slug": "RobinsonJointConsistency",
+  "issue": "TuriMath/robinson-joint-consistency-theorem#1",
+  "tier": 3,
+  "source": "A. Robinson, Indag. Math. 18 (1956) 47-58; Wikipedia, Robinson's joint consistency theorem (variant form)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Theory.isSatisfiable_iff_isFinitelySatisfiable", "Theory.models_iff_not_satisfiable", "ElementaryEmbedding.ofModelsElementaryDiagram", "Language.DirectLimit", "Embedding.IsQF.realize_embedding", "Formula.iExs", "LHom.onTheory_model", "Equiv.inducedStructure"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Elementary-chain proof: compactness gives M1, M2 with L-equivalent reducts; a compactness amalgamation step is alternated to build elementary chains in L1 and L2 with interleaved L-reducts; direct limits (own Tarski union proof over Mathlib DirectLimit) have isomorphic L-reducts, and the E2-structure is transported. Subagents proved three helper lemmas in parallel. Universes: everything stays in Type (max u v)."
+}
