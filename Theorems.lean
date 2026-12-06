@@ -2,3 +2,4 @@
 import Theorems.RobinsonJointConsistency.A
 import Theorems.RobinsonJointConsistency.B
 import Theorems.RobinsonJointConsistency.Equiv
+import Theorems.RobinsonJointConsistency.Proof
